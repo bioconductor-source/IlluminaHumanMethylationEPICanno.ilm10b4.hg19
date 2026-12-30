@@ -1,0 +1,8 @@
+{
+  "filename": "IlluminaHumanMethylationEPICanno.ilm10b4.hg19_0.6.0.tar.gz",
+  "maintainer": "Kasper Daniel Hansen <kasperdanielhansen@gmail.com>",
+  "package": "IlluminaHumanMethylationEPICanno.ilm10b4.hg19",
+  "source_ver": "src/contrib/IlluminaHumanMethylationEPICanno.ilm10b4.hg19_0.6.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/IlluminaHumanMethylationEPICanno.ilm10b4.hg19_0.6.0.tar.gz",
+  "version": "0.6.0"
+}
